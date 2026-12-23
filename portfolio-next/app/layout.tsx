@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rupam-portfolio.pages.dev"),
   title: "Rupam Bairagya | Full-Stack Software Engineer & AI Systems Architect",
   description:
     "Bento portfolio of Rupam Bairagya — Full-Stack Software Engineer specializing in React, Next.js, TypeScript, Python, Kotlin, Flutter, and AI pipelines.",
@@ -25,11 +26,28 @@ export const metadata: Metadata = {
     "AI Systems",
     "Portfolio",
   ],
+  authors: [{ name: "Rupam Bairagya", url: "https://github.com/Rupam852" }],
   openGraph: {
     title: "Rupam Bairagya | Full-Stack Software Engineer",
     description:
       "Crafting resilient full-stack web apps, native mobile clients, and AI document intelligence workflows.",
+    url: "https://rupam-portfolio.pages.dev",
+    siteName: "Rupam.dev",
     type: "website",
+    images: [
+      {
+        url: "https://avatars.githubusercontent.com/u/168587583?v=4",
+        width: 460,
+        height: 460,
+        alt: "Rupam Bairagya — Full-Stack Software Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rupam Bairagya | Full-Stack Software Engineer",
+    description:
+      "Crafting resilient full-stack web apps, native mobile clients, and AI document intelligence workflows.",
     images: ["https://avatars.githubusercontent.com/u/168587583?v=4"],
   },
 };
